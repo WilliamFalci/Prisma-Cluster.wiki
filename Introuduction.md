@@ -7,7 +7,6 @@ Created with: <p align="center">[![Generic badge](https://img.shields.io/badge/p
 
 ***
 
-<a name="disclaimer"></a>
 ## Disclaimer
 
 Prisma Cluster is not officially Releated to Prisma.io , I named this project "Prisma Cluster" because it use the powerfull of Prisma's introspection and interfacing .
@@ -55,3 +54,14 @@ All that just using the CLI, allowing you to focus on logical service architectu
 - **Why Prisma Cluster is in listening on TCP and not on HTTP/s?**
 
 Simple, many devs / sites / platforms are already stuctured with API, plus for security reasons many don't want expose directly the Database server, so... to make comfortable with the major realities outside here the most simple solution is to make the RPC call from your API server, in this way the API server will delivery directly the result of the RPC call without expose the database server
+
+
+## Logical Architecture
+
+<p align="center">Simple example of this project architecture with 2 services</p>
+
+<table width="100%" margin="auto">
+  <tbody><tr>
+    <td align="center">
+<img src="https://user-images.githubusercontent.com/36926081/157291288-3b59caa9-5b69-4c3e-b53e-f9bb39d6efd4.png">
+</td></tr></tbody></table>
