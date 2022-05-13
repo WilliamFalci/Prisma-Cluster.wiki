@@ -1,6 +1,11 @@
 <a name="top"></a>
-# <p align="center">PRISMA CLUSTER</p>
-##### <p align="center">Created with love from Italy :green_heart::white_heart::heart:</p>
+<h1 align="center" style="border:none;">PRISMA CLUSTER</h1>
+
+
+<p align="center">Created with love from Italy :green_heart::white_heart::heart:</p>
+
+***
+
 <p align="center">
    <a href="#disclaimer">Disclaimer</a>
    ・
@@ -31,11 +36,11 @@
    <a href="#replicationchanges">What about if in replication mode the Parent DB change some columns?</a>
 </p>
 
+
+***
 Created with: <p align="center">[![Generic badge](https://img.shields.io/badge/prisma-3.10.0-blue.svg)](https://www.prisma.io/) [![Generic badge](https://img.shields.io/badge/yarn-1.22.10-cyan.svg)](https://yarnpkg.com/) [![Generic badge](https://img.shields.io/badge/npx-8.5.1-red.svg)](https://www.npmjs.com/package/npx) [![Generic badge](https://img.shields.io/badge/node-16.0.0-green.svg)](https://nodejs.org/it) [![Generic badge](https://img.shields.io/badge/dotenvcli-5.0.0-magenta.svg)](https://www.npmjs.com/package/dotenv-cli) [![Generic badge](https://img.shields.io/badge/docker-20.10.12-blue.svg)](https://www.docker.com/) [![Generic badge](https://img.shields.io/badge/dockercompose-2.3.3-blue.svg)](https://docs.docker.com/compose/) [![Generic badge](https://img.shields.io/badge/jayson-3.6.6-blue.svg)](https://github.com/tedeh/jayson)</p>
 
-----------------------
-<a name="disclaimer"></a>
-## Disclaimer
+***
 
 Prisma Cluster is not officially Releated to Prisma.io , I named this project "Prisma Cluster" because it use the powerfull of Prisma's introspection and interfacing .
 
